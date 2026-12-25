@@ -37,7 +37,7 @@
 		"src/**/*"
 	],
 	"dependencies": {
-		"@cloudcannon/configuration-types": "0.0.70"
+		"@cloudcannon/configuration-types": "0.0.71"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.11",
